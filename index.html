@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonArena | Premium Gaming Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/logos/neonarena-favicon.png">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="cyber-grid"></div>
+    <div class="floating-particles"></div>
+    <div class="neon-glow"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/logos/neonarena-logo.png" alt="NeonArena">
+                <span class="logo-text">NEONARENA</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#games" class="nav-link">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Games</span>
+                </a>
+                <a href="wallet.html" class="nav-link">
+                    <i class="fas fa-wallet"></i>
+                    <span>Wallet</span>
+                </a>
+                <a href="#offers" class="nav-link">
+                    <i class="fas fa-gift"></i>
+                    <span>Offers</span>
+                </a>
+                <a href="#leaderboard" class="nav-link">
+                    <i class="fas fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+            </div>
+            
+            <div class="user-section">
+                <div class="wallet-display">
+                    <div class="balance-card">
+                        <div class="balance-type">
+                            <i class="fas fa-coins"></i>
+                            <span>Coins</span>
+                        </div>
+                        <div class="balance-amount" id="coins-balance">10,250</div>
+                    </div>
+                    <div class="balance-card">
+                        <div class="balance-type">
+                            <i class="fas fa-star"></i>
+                            <span>Bonus</span>
+                        </div>
+                        <div class="balance-amount bonus" id="bonus-balance">5,000</div>
+                    </div>
+                    <div class="balance-card">
+                        <div class="balance-type">
+                            <i class="fas fa-rupee-sign"></i>
+                            <span>Real Balance</span>
+                        </div>
+                        <div class="balance-amount real" id="real-balance">₹12,500</div>
+                    </div>
+                </div>
+                
+                <div class="user-profile">
+                    <div class="session-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="session-time">01:24:35</span>
+                    </div>
+                    <div class="profile-dropdown">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="dropdown-menu">
+                            <a href="wallet.html"><i class="fas fa-wallet"></i> My Wallet</a>
+                            <a href="#transactions"><i class="fas fa-history"></i> Transactions</a>
+                            <a href="#settings"><i class="fas fa-cog"></i> Settings</a>
+                            <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-link active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#games" class="mobile-nav-link">
+            <i class="fas fa-gamepad"></i>
+            <span>Games</span>
+        </a>
+        <a href="wallet.html" class="mobile-nav-link">
+            <i class="fas fa-wallet"></i>
+            <span>Wallet</span>
+        </a>
+        <a href="#offers" class="mobile-nav-link">
+            <i class="fas fa-gift"></i>
+            <span>Offers</span>
+        </a>
+        <a href="#leaderboard" class="mobile-nav-link">
+            <i class="fas fa-trophy"></i>
+            <span>Leaderboard</span>
+        </a>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Banner -->
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1 class="hero-title">WIN BIG IN THE <span class="neon-text">NEON ARENA</span></h1>
+                <p class="hero-subtitle">Premium Gaming Experience • Instant Withdrawals • 24/7 Support</p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">15K+</div>
+                        <div class="stat-label">Active Players</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">₹2.5Cr+</div>
+                        <div class="stat-label">Won Today</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">98%</div>
+                        <div class="stat-label">Withdrawal Rate</div>
+                    </div>
+                </div>
+                <a href="#games" class="cta-button">
+                    <span>PLAY NOW</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+        
+        <!-- Trending Games -->
+        <section class="trending-games" id="games">
+            <div class="section-header">
+                <h2><i class="fas fa-fire"></i> TRENDING GAMES</h2>
+                <div class="section-controls">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Action</button>
+                    <button class="filter-btn">Racing</button>
+                    <button class="filter-btn">Puzzle</button>
+                </div>
+            </div>
+            
+            <div class="games-grid" id="games-grid">
+                <!-- Games will be populated by JavaScript -->
+            </div>
+        </section>
+        
+        <!-- Daily Rewards -->
+        <section class="daily-rewards" id="offers">
+            <div class="section-header">
+                <h2><i class="fas fa-calendar-star"></i> DAILY CHECK-IN REWARDS</h2>
+                <div class="streak-display">
+                    <span>Current Streak: <strong>7 days</strong></span>
+                    <div class="streak-dots">
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot active"></div>
+                        <div class="streak-dot"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="rewards-carousel">
+                <div class="reward-card claimed">
+                    <div class="reward-day">Day 1</div>
+                    <div class="reward-amount">₹100</div>
+                    <div class="reward-status">Claimed</div>
+                </div>
+                <div class="reward-card claimed">
+                    <div class="reward-day">Day 2</div>
+                    <div class="reward-amount">₹200</div>
+                    <div class="reward-status">Claimed</div>
+                </div>
+                <div class="reward-card claimed">
+                    <div class="reward-day">Day 3</div>
+                    <div class="reward-amount">₹300</div>
+                    <div class="reward-status">Claimed</div>
+                </div>
+                <div class="reward-card today">
+                    <div class="reward-day">Day 4</div>
+                    <div class="reward-amount">₹500</div>
+                    <button class="claim-btn">CLAIM NOW</button>
+                </div>
+                <div class="reward-card upcoming">
+                    <div class="reward-day">Day 5</div>
+                    <div class="reward-amount">₹800</div>
+                    <div class="reward-status">Coming Soon</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Bonus Dashboard -->
+        <section class="bonus-dashboard">
+            <div class="section-header">
+                <h2><i class="fas fa-gem"></i> BONUS DASHBOARD</h2>
+            </div>
+            
+            <div class="bonus-cards">
+                <div class="bonus-card">
+                    <div class="bonus-header">
+                        <i class="fas fa-coins"></i>
+                        <h3>Earned</h3>
+                    </div>
+                    <div class="bonus-amount">₹25,000</div>
+                    <div class="bonus-progress">
+                        <div class="progress-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="bonus-card">
+                    <div class="bonus-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Used</h3>
+                    </div>
+                    <div class="bonus-amount">₹15,750</div>
+                    <div class="bonus-progress">
+                        <div class="progress-bar" style="width: 63%"></div>
+                    </div>
+                </div>
+                
+                <div class="bonus-card">
+                    <div class="bonus-header">
+                        <i class="fas fa-hourglass-end"></i>
+                        <h3>Expiring Soon</h3>
+                    </div>
+                    <div class="bonus-amount">₹3,500</div>
+                    <div class="bonus-expiry">24 hours left</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <img src="assets/logos/neonarena-logo.png" alt="NeonArena">
+                    <span class="logo-text">NEONARENA</span>
+                </div>
+                <p>Premium Online Gaming Platform<br>Licensed & Regulated</p>
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Secure</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-bolt"></i>
+                        <span>Instant Payouts</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Fair Play</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Contact Support</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <div class="support-info">
+                    <p><i class="fas fa-headset"></i> 24/7 Support</p>
+                    <p><i class="fas fa-envelope"></i> support@neonarena.com</p>
+                    <p><i class="fas fa-phone"></i> +91 1800-XXX-XXXX</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Payment Methods</h4>
+                <div class="payment-methods">
+                    <i class="fab fa-google-pay"></i>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fas fa-university"></i>
+                    <i class="fab fa-paytm"></i>
+                </div>
+                <div class="age-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>18+ Only • Play Responsibly</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 NeonArena Gaming Technologies. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Logout Modal -->
+    <div class="modal" id="logout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Confirm Logout</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to logout?</p>
+                <p class="modal-warning"><i class="fas fa-exclamation-circle"></i> Your current session will end</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="cancel-logout">Cancel</button>
+                <button class="btn-primary" id="confirm-logout">Logout</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
